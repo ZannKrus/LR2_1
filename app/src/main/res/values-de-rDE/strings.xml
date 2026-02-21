@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kulinarischer Assistent</string>
+    <string name="student_info">Yusupov D.R. T-423901</string>
+    <string name="filter_all">Alle</string>
+    <string name="filter_breakfast">Frühstück</string>
+    <string name="filter_lunch">Mittagessen</string>
+    <string name="filter_dinner">Abendessen</string>
+
+    <string name="ingredients_label">Zutaten:</string>
+    <string name="steps_label">Schritte:</string>
+
+    <string name="dish1_name">Haferflocken mit Beeren</string>
+    <string name="dish1_ingredients">Hafer, Milch, Beeren, Honig</string>
+    <string name="dish1_steps">1. Milch kochen.\n2. Hafer hinzufügen.\n3. 5 Min kochen.\n4. Beeren hinzufügen.</string>
+
+    <string name="dish2_name">Hühnersuppe</string>
+    <string name="dish2_ingredients">Huhn, Wasser, Kartoffeln, Karotten, Zwiebeln</string>
+    <string name="dish2_steps">1. Huhn kochen.\n2. Gemüse schneiden.\n3. Hinzufügen.\n4. 20 Min kochen.</string>
+
+    <string name="dish3_name">Gegrilltes Steak</string>
+    <string name="dish3_ingredients">Rindersteak, Salz, Pfeffer, Olivenöl</string>
+    <string name="dish3_steps">1. Fleisch würzen.\n2. Pfanne erhitzen.\n3. 4 Min pro Seite grillen.\n4. Ruhen lassen.</string>
+</resources>

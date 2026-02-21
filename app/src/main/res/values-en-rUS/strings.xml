@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Culinary Assistant</string>
+    <string name="student_info">Yusupov D.R. T-423901</string>
+    <string name="filter_all">All</string>
+    <string name="filter_breakfast">Breakfast</string>
+    <string name="filter_lunch">Lunch</string>
+    <string name="filter_dinner">Dinner</string>
+
+    <string name="ingredients_label">Ingredients:</string>
+    <string name="steps_label">Steps:</string>
+
+    <string name="dish1_name">Oatmeal with Berries</string>
+    <string name="dish1_ingredients">Oats, Milk, Berries, Honey</string>
+    <string name="dish1_steps">1. Boil milk.\n2. Add oats.\n3. Cook 5 mins.\n4. Add berries.</string>
+
+    <string name="dish2_name">Chicken Soup</string>
+    <string name="dish2_ingredients">Chicken, Water, Potatoes, Carrots, Onions</string>
+    <string name="dish2_steps">1. Boil chicken.\n2. Chop veg.\n3. Add to broth.\n4. Cook 20 mins.</string>
+
+    <string name="dish3_name">Grilled Steak</string>
+    <string name="dish3_ingredients">Beef Steak, Salt, Pepper, Olive Oil</string>
+    <string name="dish3_steps">1. Season meat.\n2. Heat pan.\n3. Grill 4 mins per side.\n4. Rest 5 mins.</string>
+</resources>

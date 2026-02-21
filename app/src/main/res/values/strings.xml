@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кулинарный помощник</string>
+    <string name="student_info">Юсупов Д.Р. Т-423901</string>
+
+    <string name="filter_all">Все</string>
+    <string name="filter_breakfast">Завтрак</string>
+    <string name="filter_lunch">Обед</string>
+    <string name="filter_dinner">Ужин</string>
+
+    <string name="ingredients_label">Ингредиенты:</string>
+    <string name="steps_label">Шаги:</string>
+
+    <string name="dish1_name">Овсянка с ягодами</string>
+    <string name="dish1_ingredients">Овсянка, Молоко, Ягоды, Мед</string>
+    <string name="dish1_steps">1. Вскипятить молоко.\n2. Добавить овсянку.\n3. Варить 5 мин.\n4. Добавить ягоды.</string>
+
+    <string name="dish2_name">Куриный суп</string>
+    <string name="dish2_ingredients">Курица, Вода, Картофель, Морковь, Лук</string>
+    <string name="dish2_steps">1. Отварить курицу.\n2. Нарезать овощи.\n3. Добавить в бульон.\n4. Варить 20 мин.</string>
+
+    <string name="dish3_name">Стейк на гриле</string>
+    <string name="dish3_ingredients">Стейк говяжий, Соль, Перец, Масло</string>
+    <string name="dish3_steps">1. Посолить мясо.\n2. Нагреть сковороду.\n3. Жарить 4 мин.\n4. Дать отдохнуть.</string>
+</resources>

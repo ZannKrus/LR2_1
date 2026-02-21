@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp"
+    android:paddingTop="40dp">
+
+    <LinearLayout
+        android:id="@+id/layoutLanguages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Button android:id="@+id/btnLangRu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🇷🇺 RU" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnLangEn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🇬🇧 EN" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnLangDe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🇩🇪 DE" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/layoutFilters"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@+id/layoutLanguages">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="4dp">
+
+            <Button android:id="@+id/btnFilterAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_all" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnFilterBreakfast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_breakfast" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnFilterLunch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_lunch" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnFilterDinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_dinner" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewRecipes"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintTop_toBottomOf="@+id/layoutFilters"
+        app:layout_constraintBottom_toTopOf="@+id/studentInfo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/studentInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/student_info"
+        android:textSize="12sp"
+        android:textColor="#888888"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
