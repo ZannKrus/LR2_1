@@ -23,4 +23,6 @@
     <string name="dish3_steps">1. Season meat.\n2. Heat pan.\n3. Grill 4 mins per side.\n4. Rest 5 mins.</string>
 
     <string name="btn_back">← Back</string>
+    <string name="play_audio">▶ Play Recipe</string>
+    <string name="stop_audio">⏹ Stop</string>
 </resources>

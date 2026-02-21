@@ -9,6 +9,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
+import android.media.MediaPlayer;
 
 public class RecipeAdapter extends RecyclerView.Adapter<RecipeAdapter.ViewHolder> {
     private List<Recipe> recipes;
@@ -39,7 +40,14 @@ public class RecipeAdapter extends RecyclerView.Adapter<RecipeAdapter.ViewHolder
         holder.labelIngredients.setText(context.getString(R.string.ingredients_label));
 
         holder.itemView.setOnClickListener(v -> {
+            MediaPlayer transitionPlayer = MediaPlayer.create(context, R.raw.transition_sound);
+            if (transitionPlayer != null) {
+                transitionPlayer.setOnCompletionListener(MediaPlayer::release);
+                transitionPlayer.start();
+            }
+
             Intent intent = new Intent(context, RecipeDetailActivity.class);
+            intent.putExtra("RECIPE_ID", recipe.id); // Передаем ID
             intent.putExtra("TITLE_ID", recipe.nameResId);
             intent.putExtra("INGREDIENTS_ID", recipe.ingredientsResId);
             intent.putExtra("STEPS_ID", recipe.stepsResId);

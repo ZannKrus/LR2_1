@@ -24,4 +24,6 @@
     <string name="dish3_steps">1. Посолить мясо.\n2. Нагреть сковороду.\n3. Жарить 4 мин.\n4. Дать отдохнуть.</string>
 
     <string name="btn_back">← Назад</string>
+    <string name="play_audio">▶ Слушать рецепт</string>
+    <string name="stop_audio">⏹ Остановить</string>
 </resources>

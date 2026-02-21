@@ -8,6 +8,7 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
 import java.util.List;
+import android.media.MediaPlayer;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -19,15 +20,19 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
         LocaleHelper.setLocale(this, LocaleHelper.getLanguage(this));
-
         setContentView(R.layout.activity_main);
 
+        MediaPlayer startupPlayer = MediaPlayer.create(this, R.raw.startup_sound);
+        if (startupPlayer != null) {
+            startupPlayer.setOnCompletionListener(MediaPlayer::release);
+            startupPlayer.start();
+        }
+
         allRecipes = new ArrayList<>();
-        allRecipes.add(new Recipe(R.string.dish1_name, R.string.dish1_ingredients, R.string.dish1_steps, "breakfast"));
-        allRecipes.add(new Recipe(R.string.dish2_name, R.string.dish2_ingredients, R.string.dish2_steps, "lunch"));
-        allRecipes.add(new Recipe(R.string.dish3_name, R.string.dish3_ingredients, R.string.dish3_steps, "dinner"));
+        allRecipes.add(new Recipe("dish1", R.string.dish1_name, R.string.dish1_ingredients, R.string.dish1_steps, "breakfast"));
+        allRecipes.add(new Recipe("dish2", R.string.dish2_name, R.string.dish2_ingredients, R.string.dish2_steps, "lunch"));
+        allRecipes.add(new Recipe("dish3", R.string.dish3_name, R.string.dish3_ingredients, R.string.dish3_steps, "dinner"));
 
         recyclerView = findViewById(R.id.recyclerViewRecipes);
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
