@@ -21,4 +21,6 @@
     <string name="dish3_name">Gegrilltes Steak</string>
     <string name="dish3_ingredients">Rindersteak, Salz, Pfeffer, Olivenöl</string>
     <string name="dish3_steps">1. Fleisch würzen.\n2. Pfanne erhitzen.\n3. 4 Min pro Seite grillen.\n4. Ruhen lassen.</string>
+
+    <string name="btn_back">← Zurück</string>
 </resources>

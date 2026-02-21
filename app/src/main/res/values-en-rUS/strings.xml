@@ -21,4 +21,6 @@
     <string name="dish3_name">Grilled Steak</string>
     <string name="dish3_ingredients">Beef Steak, Salt, Pepper, Olive Oil</string>
     <string name="dish3_steps">1. Season meat.\n2. Heat pan.\n3. Grill 4 mins per side.\n4. Rest 5 mins.</string>
+
+    <string name="btn_back">← Back</string>
 </resources>

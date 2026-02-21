@@ -22,4 +22,6 @@
     <string name="dish3_name">Стейк на гриле</string>
     <string name="dish3_ingredients">Стейк говяжий, Соль, Перец, Масло</string>
     <string name="dish3_steps">1. Посолить мясо.\n2. Нагреть сковороду.\n3. Жарить 4 мин.\n4. Дать отдохнуть.</string>
+
+    <string name="btn_back">← Назад</string>
 </resources>

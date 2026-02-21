@@ -1,6 +1,7 @@
 package com.example.lr2_1;
 
 import android.content.Context;
+import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -35,24 +36,28 @@ public class RecipeAdapter extends RecyclerView.Adapter<RecipeAdapter.ViewHolder
 
         holder.title.setText(context.getString(recipe.nameResId));
         holder.ingredients.setText(context.getString(recipe.ingredientsResId));
-        holder.steps.setText(context.getString(recipe.stepsResId));
-
         holder.labelIngredients.setText(context.getString(R.string.ingredients_label));
-        holder.labelSteps.setText(context.getString(R.string.steps_label));
+
+        holder.itemView.setOnClickListener(v -> {
+            Intent intent = new Intent(context, RecipeDetailActivity.class);
+            intent.putExtra("TITLE_ID", recipe.nameResId);
+            intent.putExtra("INGREDIENTS_ID", recipe.ingredientsResId);
+            intent.putExtra("STEPS_ID", recipe.stepsResId);
+            context.startActivity(intent);
+        });
     }
 
     @Override
     public int getItemCount() { return recipes.size(); }
 
     public static class ViewHolder extends RecyclerView.ViewHolder {
-        TextView title, ingredients, steps, labelIngredients, labelSteps;
+        TextView title, ingredients, labelIngredients;
+
         public ViewHolder(View itemView) {
             super(itemView);
             title = itemView.findViewById(R.id.textTitle);
             ingredients = itemView.findViewById(R.id.textIngredients);
-            steps = itemView.findViewById(R.id.textSteps);
             labelIngredients = itemView.findViewById(R.id.labelIngredients);
-            labelSteps = itemView.findViewById(R.id.labelSteps);
         }
     }
 }
