@@ -25,4 +25,15 @@
     <string name="btn_back">← Back</string>
     <string name="play_audio">▶ Play Recipe</string>
     <string name="stop_audio">⏹ Stop</string>
+
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_set">Set</string>
+    <string name="timer_min_hint">Min</string>
+    <string name="timer_milk">Boiling milk</string>
+    <string name="timer_oats">Cooking oats</string>
+    <string name="timer_chicken">Boiling chicken</string>
+    <string name="timer_steak">Grilling steak</string>
+
 </resources>

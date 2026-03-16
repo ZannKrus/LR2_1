@@ -26,4 +26,15 @@
     <string name="btn_back">← Назад</string>
     <string name="play_audio">▶ Слушать рецепт</string>
     <string name="stop_audio">⏹ Остановить</string>
+
+    <string name="timer_start">Старт</string>
+    <string name="timer_pause">Пауза</string>
+    <string name="timer_reset">Сброс</string>
+    <string name="timer_set">Установить</string>
+    <string name="timer_min_hint">Мин</string>
+    <string name="timer_milk">Кипячение молока</string>
+    <string name="timer_oats">Варка овсянки</string>
+    <string name="timer_chicken">Варка курицы</string>
+    <string name="timer_steak">Жарка стейка</string>
+
 </resources>

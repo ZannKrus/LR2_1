@@ -25,4 +25,15 @@
     <string name="btn_back">← Zurück</string>
     <string name="play_audio">▶ Rezept anhören</string>
     <string name="stop_audio">⏹ Stopp</string>
+
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_reset">Zurücksetzen</string>
+    <string name="timer_set">Einstellen</string>
+    <string name="timer_min_hint">Min</string>
+    <string name="timer_milk">Milch kochen</string>
+    <string name="timer_oats">Hafer kochen</string>
+    <string name="timer_chicken">Huhn kochen</string>
+    <string name="timer_steak">Steak grillen</string>
+
 </resources>
